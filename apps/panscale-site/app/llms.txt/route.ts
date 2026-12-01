@@ -1,5 +1,7 @@
 import { dot } from "@panscale/config";
 
+export const dynamic = "force-static";
+
 export function GET() {
   const base = dot.project.links.github.state === "configured" ? "" : "";
 

@@ -8,6 +8,10 @@ type Params = {
   params: Promise<{ slug?: string[] }>;
 };
 
+export function generateStaticParams() {
+  return source.generateParams();
+}
+
 export default async function DocsPageRoute({ params }: Params) {
   const { slug } = await params;
   const page = source.getPage(slug ?? []);

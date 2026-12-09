@@ -1,5 +1,11 @@
 # @panscale/core
 
+## 0.4.1
+
+### Patch Changes
+
+- [#15](https://github.com/PanScale/PanScale/pull/15) [`782e5a7`](https://github.com/PanScale/PanScale/commit/782e5a7faecb52791fa16ad859f0054586ff5a31) Thanks [@byoklab](https://github.com/byoklab)! - Development tooling only: the workspace now typechecks with TypeScript 7. No change to the published code or its API.
+
 ## 0.4.0
 
 ### Minor Changes

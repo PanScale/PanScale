@@ -1,5 +1,14 @@
 # panscale-site
 
+## 0.1.4
+
+### Patch Changes
+
+- Updated dependencies [[`782e5a7`](https://github.com/PanScale/PanScale/commit/782e5a7faecb52791fa16ad859f0054586ff5a31)]:
+  - @panscale/core@0.4.1
+  - @panscale/web@0.4.1
+  - @panscale/react@0.3.4
+
 ## 0.1.3
 
 ### Patch Changes

@@ -46,5 +46,8 @@
     "type": "git",
     "url": "git+https://github.com/PanScale/PanScale.git",
     "directory": "packages/panscale-react"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/"
   }
 }

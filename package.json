@@ -23,7 +23,7 @@
     "changeset": "changeset",
     "changeset:publish": "changeset publish",
     "changeset:version": "changeset version",
-    "check": "guardrails verify-diff && guardrails doctor && node ./scripts/pack-verify.mjs && node ./scripts/dot-validate.mjs && node ./scripts/docs-sync.mjs && node ./scripts/docs-orphans.mjs && node ./scripts/pack-smoke.mjs && node ./scripts/changeset-required.mjs",
+    "check": "guardrails verify-diff && guardrails doctor && node ./scripts/pack-verify.mjs && node ./scripts/dot-validate.mjs && node ./scripts/docs-sync.mjs && node ./scripts/docs-orphans.mjs && guardrails pack && node ./scripts/changeset-required.mjs",
     "dev": "turbo dev --parallel"
   },
   "type": "module"

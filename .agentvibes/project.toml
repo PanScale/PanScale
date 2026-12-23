@@ -12,3 +12,6 @@ componentModel = "conventional"    # two-tier | conventional
 [npm]
 visibility = "public"
 registry = "https://registry.npmjs.org/"
+
+[npm.packages."@panscale/react-native"]
+runtime = "react-native"

@@ -44,5 +44,8 @@
     "type": "git",
     "url": "git+https://github.com/PanScale/PanScale.git",
     "directory": "packages/panscale-web"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/"
   }
 }

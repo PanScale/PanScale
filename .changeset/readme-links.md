@@ -5,4 +5,4 @@
 "@panscale/web": patch
 ---
 
-The README links to the documentation.
+The package has a README.

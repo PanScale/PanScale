@@ -12,17 +12,3 @@ componentModel = "conventional"    # two-tier | conventional
 [npm]
 visibility = "public"
 registry = "https://registry.npmjs.org/"
-docs = "https://panscale.yatsyk.com/docs"
-preview = "https://panscale.yatsyk.com/playground"
-
-[npm.packages."@panscale/core"]
-docs = "https://panscale.yatsyk.com/docs/core"
-
-[npm.packages."@panscale/react"]
-docs = "https://panscale.yatsyk.com/docs/react"
-
-[npm.packages."@panscale/react-native"]
-docs = "https://panscale.yatsyk.com/docs/react-native"
-
-[npm.packages."@panscale/web"]
-docs = "https://panscale.yatsyk.com/docs/web"

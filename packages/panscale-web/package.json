@@ -1,6 +1,7 @@
 {
   "name": "@panscale/web",
   "version": "0.4.0",
+  "description": "Connects the PanScale engine to a web page element: mouse, touch, wheel, pointer and gesture events.",
   "type": "module",
   "license": "MIT",
   "engines": {

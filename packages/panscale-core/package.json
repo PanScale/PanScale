@@ -1,6 +1,7 @@
 {
   "name": "@panscale/core",
   "version": "0.4.0",
+  "description": "Pan, zoom and scroll engine with momentum, bounce, snapping and pull to refresh; no DOM or React code.",
   "type": "module",
   "license": "MIT",
   "engines": {

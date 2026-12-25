@@ -1,6 +1,7 @@
 {
   "name": "@panscale/react-native",
   "version": "0.3.3",
+  "description": "React Native bindings for PanScale pan and zoom: ScalerView, zoom controls and a reset button.",
   "type": "module",
   "license": "MIT",
   "engines": {

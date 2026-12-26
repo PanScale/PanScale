@@ -28,7 +28,7 @@ new Scaler(callback: (values: ScalerValues) => void, options?: Partial<ScalerOpt
 - `getValues(): ScalerValues` — Get current transform values
 - `doTouchStart(touches, timeStamp)` — Handle touch start
 - `doTouchMove(touches, timeStamp)` — Handle touch move
-- `doTouchEnd(timeStamp)` — Handle touch end
+- `doTouchEnd(timeStamp)` — Handle touch end. The content glides on only when the last move was at most 100 ms before; pass times of the same clock as for the moves
 - `doMouseZoom(wheelDelta, timeStamp, pageX, pageY)` — Handle mouse wheel zoom
 - `activatePullToRefresh(height, callbacks)` — Enable pull-to-refresh
 - `finishPullToRefresh()` — Complete pull-to-refresh cycle

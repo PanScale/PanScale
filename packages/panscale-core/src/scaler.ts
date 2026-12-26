@@ -35,6 +35,9 @@ import {
   deactivatePullToRefresh
 } from "./pull-to-refresh";
 
+/** A finger that has not moved for longer than this before it lifts was at rest: no momentum. In milliseconds. */
+const REST_BEFORE_LIFT_MS = 100;
+
 /** Main Scaler class — runtime-agnostic pan/zoom/scroll engine. */
 export class Scaler {
   private readonly options: ScalerOptions;
@@ -509,6 +512,8 @@ export class Scaler {
   private calculateVelocity(timeStamp: number): { velocityX: number; velocityY: number } {
     const points = this.velocityTrackingPoints;
     if (points.length < 2) return { velocityX: 0, velocityY: 0 };
+    // A resting finger sends no moves, so the points alone still show the speed from before the rest.
+    if (timeStamp - this.lastTouchTime > REST_BEFORE_LIFT_MS) return { velocityX: 0, velocityY: 0 };
 
     const last = points[points.length - 1]!;
     const first = points[0]!;

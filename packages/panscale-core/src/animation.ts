@@ -8,7 +8,8 @@ function detectProvider(): AnimationProvider {
     };
   }
   return {
-    requestFrame: (cb) => setTimeout(cb, 1000 / 60) as unknown as number,
+    // Outside a browser a timer is an object that converts to the number clearTimeout accepts.
+    requestFrame: (cb) => Number(setTimeout(cb, 1000 / 60)),
     cancelFrame: (id) => clearTimeout(id)
   };
 }

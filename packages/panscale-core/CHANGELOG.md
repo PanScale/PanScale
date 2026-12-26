@@ -1,5 +1,19 @@
 # @panscale/core
 
+## 0.4.1
+
+### Patch Changes
+
+- [#19](https://github.com/PanScale/PanScale/pull/19) [`a30fc95`](https://github.com/PanScale/PanScale/commit/a30fc95a327f1316c1f2289dba97f1260846ef4f) Thanks [@byoklab](https://github.com/byoklab)! - Add a package description.
+
+- [#16](https://github.com/PanScale/PanScale/pull/16) [`5dfda76`](https://github.com/PanScale/PanScale/commit/5dfda760cfda52fffcc03747ad8305c0c320db2a) Thanks [@byoklab](https://github.com/byoklab)! - The package has a README.
+
+- [#21](https://github.com/PanScale/PanScale/pull/21) [`24423bd`](https://github.com/PanScale/PanScale/commit/24423bdad953975d657e5513e45f262e7c32805d) Thanks [@byoklab](https://github.com/byoklab)! - A drag that rests for more than 100 ms before the finger lifts no longer glides on. The time passed to `doTouchEnd` is now compared with the last move.
+
+- [#20](https://github.com/PanScale/PanScale/pull/20) [`9328d31`](https://github.com/PanScale/PanScale/commit/9328d31e2c2b4db7036e8bd477e7c42ebbbaa286) Thanks [@byoklab](https://github.com/byoklab)! - Without `requestAnimationFrame`, the fallback frame id is a real number, as the type says.
+
+- [#15](https://github.com/PanScale/PanScale/pull/15) [`782e5a7`](https://github.com/PanScale/PanScale/commit/782e5a7faecb52791fa16ad859f0054586ff5a31) Thanks [@byoklab](https://github.com/byoklab)! - Development tooling only: the workspace now typechecks with TypeScript 7. No change to the published code or its API.
+
 ## 0.4.0
 
 ### Minor Changes

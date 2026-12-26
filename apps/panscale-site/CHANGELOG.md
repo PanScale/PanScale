@@ -1,5 +1,14 @@
 # panscale-site
 
+## 0.1.4
+
+### Patch Changes
+
+- Updated dependencies [[`a30fc95`](https://github.com/PanScale/PanScale/commit/a30fc95a327f1316c1f2289dba97f1260846ef4f), [`5dfda76`](https://github.com/PanScale/PanScale/commit/5dfda760cfda52fffcc03747ad8305c0c320db2a), [`24423bd`](https://github.com/PanScale/PanScale/commit/24423bdad953975d657e5513e45f262e7c32805d), [`9328d31`](https://github.com/PanScale/PanScale/commit/9328d31e2c2b4db7036e8bd477e7c42ebbbaa286), [`782e5a7`](https://github.com/PanScale/PanScale/commit/782e5a7faecb52791fa16ad859f0054586ff5a31)]:
+  - @panscale/core@0.4.1
+  - @panscale/react@0.3.4
+  - @panscale/web@0.4.1
+
 ## 0.1.3
 
 ### Patch Changes

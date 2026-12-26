@@ -1,5 +1,15 @@
 # @panscale/react
 
+## 0.3.4
+
+### Patch Changes
+
+- [#19](https://github.com/PanScale/PanScale/pull/19) [`a30fc95`](https://github.com/PanScale/PanScale/commit/a30fc95a327f1316c1f2289dba97f1260846ef4f) Thanks [@byoklab](https://github.com/byoklab)! - Add a package description.
+
+- [#16](https://github.com/PanScale/PanScale/pull/16) [`5dfda76`](https://github.com/PanScale/PanScale/commit/5dfda760cfda52fffcc03747ad8305c0c320db2a) Thanks [@byoklab](https://github.com/byoklab)! - The package has a README.
+
+- [#15](https://github.com/PanScale/PanScale/pull/15) [`782e5a7`](https://github.com/PanScale/PanScale/commit/782e5a7faecb52791fa16ad859f0054586ff5a31) Thanks [@byoklab](https://github.com/byoklab)! - Development tooling only: the workspace now typechecks with TypeScript 7. No change to the published code or its API.
+
 ## 0.3.3
 
 ### Patch Changes
